@@ -1,5 +1,10 @@
 # [Welcome to Dynamics GP](index.md)
 ## [Resource Directory](resources.md)
+
+## Migrate to Dynamics 365 Business Central online
+### [Introduction](upgrade/migrate-gp-bc-intro.md)
+### [Compare Work in Dynamics GP to Business Central](upgrade/migrate-gp-bc.md)
+
 <!--- what's new-->
 ## What's new
 ### [Introduction](whats-new/introduction.md)
@@ -229,6 +234,4 @@
 #### [Module upgrades from Dynamics GP 2013](upgrade/module-upgrades-from-microsoft-dynamics-gp-2013.md)
 ### [After you upgrade](upgrade/after-you-upgrade.md)
 #### [Company data conversion](upgrade/company-data-conversion.md)
-## Migrate to Dynamics 365 Business Central online
-### [Introduction](upgrade/migrate-gp-bc-intro.md)
-### [Compare Work in Dynamics GP to Business Central](upgrade/migrate-gp-bc.md)
+
