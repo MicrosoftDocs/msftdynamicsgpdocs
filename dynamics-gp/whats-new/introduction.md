@@ -14,7 +14,7 @@ ms.date: 10/01/2019
 
 # What's New Overview
 
-[!INCLUDE[gp_eol](../includes/include-gp-eol-note.md)]
+[!INCLUDE[gp_eol](../includes/include_gp_eol_note.md)]
 
 The What’s New section is your guide to enhancements in Dynamics GP. We add tax updates as required.
 
