@@ -283,7 +283,7 @@ You use the **Payroll R1 Edit** window to make changes to RL records. You use th
 
 ## Chapter 4: Tax updates
 
-This chapter lists changes to federal, provincial, and territorial tax rates for 2023. For detailed information about taxes, refer to the [Canada Revenue Agency Web site](https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html) and [Revenue Quebec's Web site](https://www.revenu.gouv.qc.ca/).
+This chapter lists changes to federal, provincial, and territorial tax rates for 2027. For detailed information about taxes, refer to the [Canada Revenue Agency Web site](https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html) and [Revenue Quebec's Web site](https://www.revenu.gouv.qc.ca/).
 
 ### Pension Plan, Employment Insurance, and Parental Insurance changes
 
@@ -385,6 +385,8 @@ The Eligible Dependent amount increases by the index factor to \$16,879 (formerl
 The following provinces and territories have tax changes for 2027.
 
 > [!NOTE]
+> The format to this page has changed a little.  Instead of listing each Provincial and Territory tax change under each section I have included a chart at the end with all. Please review chart for information regarding the values.
+> [!NOTE]
 > The figures in the following tables are those supplied by the relevant revenue agencies. The actual figures calculated by Canadian Payroll may differ slightly due to rounding. This issue is recognized by the CRA and the  differences will not subject you to penalties for over- or under-withholding.
 
 #### Alberta 
@@ -393,7 +395,6 @@ The following provinces and territories have tax changes for 2027.
 
 - The Alberta spouse or common-law partner amount is \$23,225 (formerly \$22,769).
 
-![Alberta tax changes](media/AB2026.JPG)
 
 #### British Columbia
 
@@ -401,7 +402,6 @@ The following provinces and territories have tax changes for 2027.
 
 - The British Columbia spouse or common-law partner amount (and eligible dependent) increases by the index factor and is revised to \$13,216  (formerly \$13,216).
 
-![British Columbia tax changes](media/BC2026.JPG)
 
 #### Manitoba
 
@@ -409,7 +409,6 @@ The following provinces and territories have tax changes for 2027.
 
 - The Manitoba spouse or common-law partner amount is \$15,780 (formerly \$15,780).
 
-![Manitoba tax changes](media/MB2026.JPG)
 
 #### New Brunswick
 
@@ -417,7 +416,6 @@ The following provinces and territories have tax changes for 2027.
 
 - The spouse or common-law partner amount increases by the index factor and is revised to \$14,019 (formerly \$13,664).
 
-![New Brunswick tax changes](media/NB2026.JPG)
 
 #### Newfoundland and Labrador
 
@@ -425,7 +423,6 @@ The following provinces and territories have tax changes for 2027.
 
 - The spouse or common-law partner amount increases by the index factor and is revised to \$15,495 (formerly \$11,188), if the original amount wasn't zero.
 
-![Newfoundland and Labrador tax changes](media/NL2026.JPG)
 
 #### Northwest Territories
 
@@ -433,7 +430,6 @@ The following provinces and territories have tax changes for 2027.
 
 - The spouse or common-law partner amount increases by the index factor and is revised to \$18,672 (formerly \$18,198), if the original amount wasn't zero.
 
-![Northwest tax changes](media/NT2026.JPG)
 
 #### Nova Scotia
 
@@ -441,7 +437,6 @@ The following provinces and territories have tax changes for 2027.
 
 - The spouse or common-law partner amount is also BPANS Formula \$12,350.
 
-![Nova Scotia tax changes](media/NS2026.JPG)
 
 #### Nunavut
 
@@ -449,7 +444,6 @@ The following provinces and territories have tax changes for 2027.
 
 - The spouse or common-law partner amount increases by the index factor and is usually revised to \$20,170 (formerly \$19,659, if the original amount was not zero.
 
-![Nunavut tax changes](media/NU2026.JPG)
 
 #### Ontario
 
@@ -457,13 +451,11 @@ The following provinces and territories have tax changes for 2027.
 
 - The Ontario Spouse or Common-law Partner amount increases by the index factor and is usually revised to \$13,261 (formerly \$12,989).
 
-![Ontario tax changes](media/ON2026.JPG)
 
 #### Prince Edward Island 
 
 - The legislated Prince Edward Island basic personal amount increased from \$15,000 to \$15,000 
 
-![Prince Edward island tax changes](media/PE2026.JPG)
 
 #### Quebec
 
@@ -479,7 +471,6 @@ The deduction for Employment income has been increased to \$1,450 formerly \$1,4
 
 - The Spouse Common Law Partner amount increases by the index factor, so it is  usually revised to \$21,411 (formerly \$20,381).
 
-![Saskatchewan tax changes](media/SK2026.JPG)
 
 #### Yukon
 
@@ -487,7 +478,9 @@ The deduction for Employment income has been increased to \$1,450 formerly \$1,4
 
 - The spouse or common-law partner amount increases by the index factor and is usually revised to BPAYT formula \$16,879 (formerly \$16,452), provided the original amount was not zero.
 
-![Yukon tax changes](media/YT2026.JPG)
+####  Table:  Rates (R,V), income thresholds (A), and constants (K, KP) for 2027
+
+Insert here. 
 
 ### Updating basic personal amounts
 
