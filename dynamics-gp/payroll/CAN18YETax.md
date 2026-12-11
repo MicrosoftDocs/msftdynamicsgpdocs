@@ -7,7 +7,7 @@ manager: jswymer
 ms.topic: article
 ms.reviewer: jswymer
 ms.author: aeckman
-ms.date: 12/5/2025
+ms.date: 12/11/2026
 ---
 
 # Canadian Payroll 2026 Year-end Update & 2027 Tax Update
@@ -368,7 +368,7 @@ The explanation of the Cumulative Averaging convention is the best resource.
 
 Effective January 1, 2027 the federal tax rate noted below. The federal index factor is 1.020. The income thresholds are revised as follows.
 
-![income thresholds](media/FED2026.JPG)
+![Income thresholds](media/FED2026.JPG)
 
 ### Federal personal amounts
 
@@ -385,9 +385,9 @@ The Eligible Dependent amount increases by the index factor to \$16,879 (formerl
 The following provinces and territories have tax changes for 2027.
 
 > [!NOTE]
-> The format to this page has changed a little.  Instead of listing each Provincial and Territory tax change under each section I have included a chart at the end with all. Please review chart for information regarding the values.
-> [!NOTE]
-> The figures in the following tables are those supplied by the relevant revenue agencies. The actual figures calculated by Canadian Payroll may differ slightly due to rounding. This issue is recognized by the CRA and the  differences will not subject you to penalties for over- or under-withholding.
+> For provincial and territorial tax rates, income thresholds, and constants, see the table at the end of this section.
+>
+> The figures in the tables are supplied by the relevant revenue agencies. Canadian Payroll calculations may differ slightly due to rounding. The CRA recognizes these rounding differences and doesn't impose penalties for over- or under-withholding caused by them.
 
 #### Alberta 
 
@@ -480,7 +480,7 @@ The deduction for Employment income has been increased to \$1,450 formerly \$1,4
 
 ####  Table:  Rates (R,V), income thresholds (A), and constants (K, KP) for 2027
 
-Insert here. 
+![Table rates](media/FED2026.JPG)
 
 ### Updating basic personal amounts
 
