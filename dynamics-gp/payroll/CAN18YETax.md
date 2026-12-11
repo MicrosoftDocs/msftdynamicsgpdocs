@@ -6,13 +6,13 @@ author: theley502
 manager: jswymer
 ms.topic: article
 ms.reviewer: jswymer
-ms.author: theley
-ms.date: 12/5/2025
+ms.author: aeckman
+ms.date: 12/11/2026
 ---
 
-# Canadian Payroll 2025 Year-end Update & 2026 Tax Update
+# Canadian Payroll 2026 Year-end Update & 2027 Tax Update
 
-This document contains instructions for updating the Canadian Payroll module for Microsoft Dynamics GP for 2025 filing requirements. This update also includes Round 1 tax updates for 2026 federal, provincial, and territorial taxes.
+This document contains instructions for updating the Canadian Payroll module for Microsoft Dynamics GP for 2026 filing requirements. This update also includes Round 1 tax updates for 2027 federal, provincial, and territorial taxes.
 
 These instructions assume that you are already familiar with Microsoft Dynamics GP Canadian Payroll.
 
@@ -36,19 +36,19 @@ This document contains the following chapters:
 
 ### What's changed
 
-The 2025 Year-End Update/2026 Tax Update contains changes in the information that's submitted to the Canada Revenue Agency (CRA) and Ministère du Revenu du Québec.
+The 2026 Year-End Update/2027 Tax Update contains changes in the information that's submitted to the Canada Revenue Agency (CRA) and Ministère du Revenu du Québec.
 
 > [!NOTE]
-> For more information, see the [updated blog of recent changes for Canadian Payroll](https://community.dynamics.com/blogs/post/?postid=4f9a4403-fbd1-f011-bbd3-7c1e527f8bbe).
+> For more information, see the [updated blog of recent changes for Canadian Payroll](https://community.dynamics.com/blogs/post/?postid=af0cd577-fbf3-f111-84eb-6045bda97caf).
 
 #### Tax changes
 
-See [Chapter 4: Tax updates](#chapter-4-tax-updates) for a description of the 2026 federal, provincial, and territorial tax changes.
+See [Chapter 4: Tax updates](#chapter-4-tax-updates) for a description of the 2027 federal, provincial, and territorial tax changes.
 
 
 #### General application changes
 
-The 2024 Year-End Update/2025 Tax Update contains application bug fixes and functionality updates to comply with regulatory changes.
+The 2026 Year-End Update/2027 Tax Update contains application bug fixes and functionality updates to comply with regulatory changes.
 
 #### XML and form changes
 
@@ -73,7 +73,7 @@ Save backup copies of your Reports.dic, R7131.dic, F7131.dic, Forms.dic, and Dyn
 
 If you have questions about Canadian Payroll year-end closing procedures and your Microsoft Business Solutions Partner isn't available, there are several resources, in addition to this document, to assist in answering your year-end questions.
 
-#### 2025 year-end information
+#### 2026 year-end information
 
 Look at [Dynamics GP Downloads](/dynamics/s-e/gp/cagptuye2018_285) to find out what year-end maintenance and tax changes are included in each update and to download the update. All instructions for downloading and installing the tax updates also will be provided there.
 
@@ -85,10 +85,10 @@ Use the following checklist for Canadian Payroll year-end processing. For detail
 
 |**Step**|**Description** |
 |----------|--------------|
-| 1.       | Complete all 2025 pay runs. |
-| 2.       | Note: Any batch with a cheque date of 2026 should be processed after the Year End File Reset. For example, if the cheque date of your final pay period for 2025 is January 1, 2026, the 2026 tax tables must be used for that pay run. |
+| 1.       | Complete all 2026 pay runs. |
+| 2.       | Note: Any batch with a cheque date of 2027 should be processed after the Year End File Reset. For example, if the cheque date of your final pay period for 2026 is January 1, 2027, the 2027 tax tables must be used for that pay run. |
 | 3.       | Complete any necessary payroll reports for current year.        |
-| 4.       | Install the 2025 Canadian Payroll Year-End Update. See [Installing the update](#installing-the-update).      |
+| 4.       | Install the 2026 Canadian Payroll Year-End Update. See [Installing the update](#installing-the-update).      |
 | 5.       | Note: Do not restart Microsoft Dynamics GP on any workstation until the update has been installed on all workstations that run the application.       |
 | 6.       | Complete the Year End File Reset.                                       |
 | 7.       | Note: To ensure that all tables are available for resetting, make sure that the Year End File Reset window is the only window open in Microsoft Dynamics GP.|
@@ -101,16 +101,16 @@ Use the following checklist for Canadian Payroll year-end processing. For detail
 > [!NOTE]
 > By law, you must be able to reproduce original or amended T4, T4A, and RL-1 slips for a predefined (agency assigned) number of years after the original filing. To meet this requirement, be sure to keep backups of all your Canadian Payroll data files, as well as copies of reports, tax forms, and filings. Canadian Payroll will only allow you to re-create a prior year filing if you save backup copies of the prior reporting year data.  
 
-To make it easier to determine CPP and EI maximums between running a payroll in a new year (2026 maximums) and printing T4's from prior years (2025 maximum), two constants are created each with the year maximum in place.
+To make it easier to determine CPP and EI maximums between running a payroll in a new year (2027 maximums) and printing T4's from prior years (2026 maximum), two constants are created each with the year maximum in place.
 
 Example:
 
-- Constant 1 2025 Maximum
-- Constant 2 2026 Maximum
+- Constant 1 2026 Maximum
+- Constant 2 2027 Maximum
 
 To determine when you run a payroll what maximum to use, the system looks to the **Federal Basic Personal Amount** in the Tax Credit Control window.
 Tools | Setup | Payroll Canada | Control | Tax Credits.
-The system expects the amount of $16,452 for Federal Basic personal Amount in the control and then it will pull the 2026 maximum.
+The system expects the amount of $16,879 for Federal Basic personal Amount in the control and then it will pull the 2027 maximum.
 
 
 ## Chapter 2: Preparation and installation
@@ -119,7 +119,7 @@ This portion of the documentation specifies the requirements for installing the 
 
 ### Supported versions
 
-The 2025 Year-End Update / 2026 Tax Update supports Microsoft Dynamics GP (18.8). To identify the Microsoft Dynamics GP release you're using, start the application and choose Help \>\> About Microsoft Dynamics GP.
+The 2026 Year-End Update / 2027 Tax Update supports Microsoft Dynamics GP (18.9). To identify the Microsoft Dynamics GP release you're using, start the application and choose Help \>\> About Microsoft Dynamics GP.
 
 To identify the Canadian Payroll release you're using, start Microsoft Dynamics GP, then open the Payroll Control Setup – Canada window (Microsoft Dynamics GP menu \>\>Tools \>\> Setup \>\> Payroll – Canada \>\> Control). You should see the release number in the upper left corner of the window.
 
@@ -161,7 +161,7 @@ The update must be installed on each client workstation where Microsoft Dynamics
     Save the .msp file to a folder on the local disk drive of the server  workstation that runs Microsoft Dynamics GP.
 
     > [!NOTE]
-    > The year-end update file also includes all prior Microsoft Dynamics GP updates. See also [Service Pack, Hotfix, and Compliance Update Patch Releases for Microsoft Dynamics GP](/dynamics/s-e/gp/mdgp2018_patchreleases_377). This update is inclusive of the October 2025 release for Microsoft Dynamics GP.
+    > The year-end update file also includes all prior Microsoft Dynamics GP updates. See also [Service Pack, Hotfix, and Compliance Update Patch Releases for Microsoft Dynamics GP](/dynamics/s-e/gp/mdgp2018_patchreleases_377). This update is inclusive of the October 2026 release for Microsoft Dynamics GP.
 
 2. Double-click the file that you just downloaded. Progress windows appear as space requirements are verified and files are installed.
 
@@ -283,19 +283,19 @@ You use the **Payroll R1 Edit** window to make changes to RL records. You use th
 
 ## Chapter 4: Tax updates
 
-This chapter lists changes to federal, provincial, and territorial tax rates for 2023. For detailed information about taxes, refer to the [Canada Revenue Agency Web site](https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html) and [Revenue Quebec's Web site](https://www.revenu.gouv.qc.ca/).
+This chapter lists changes to federal, provincial, and territorial tax rates for 2027. For detailed information about taxes, refer to the [Canada Revenue Agency Web site](https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html) and [Revenue Quebec's Web site](https://www.revenu.gouv.qc.ca/).
 
 ### Pension Plan, Employment Insurance, and Parental Insurance changes
 
 #### CPP
 
-Contribution rates for both employers and employees for 2026 is 5.95%. The following changes are in effect for CPP:
+Contribution rates for both employers and employees for 2027 is 5.75%. The following changes are in effect for CPP:
 
-- The maximum pensionable earnings amount will be updated to \$74,600, from \$71,300
+- The maximum pensionable earnings amount will be updated to \$76,700, from \$74,600
 
 - The basic exemption remains unchanged at \$3,500.
 
-- The maximum contribution amount for the year increases to \$4,230.45, from \$4,034.10.
+- The maximum contribution amount for the year increases to \$4,209.00, from \$4,230.45.
 
 > [!NOTE]
 > - Changes to CPP/QPP effective Jan 1, 2024, remains for the 2026 year.
@@ -303,33 +303,39 @@ Contribution rates for both employers and employees for 2026 is 5.95%. The follo
 > - As part of this, we need to track the additional tax withholding and display it in the same places as the original CPP/QPP.
 > - **No new codes need to be set up for this**
 
+#### CPP2
+
+CPP2 is the additional CPP contribution calculated on earnings above the YMPE, up to the Year’s Additional Maximum Pensionable Earnings (YAMPE).
+For 2027:
+- CPP2: 4.0% rate, with a YAMPE of $87,400, covering the $10,700 of additional pensionable earnings and a maximum annual contribution of $428.0011
+
 
 #### EI for non-Quebec employees
 
-- The EI Maximum Annual Insurable Earnings amount increases to \$68,900, from \$65,700
+- The EI Maximum Annual Insurable Earnings amount increases to \$70,800, from \$68,900
 
-- The EI premium amount is 1.63%. The EI maximum annual premium amount will be \$1,123.07 from \$1,077.48 
+- The EI premium amount is 1.64%. The EI maximum annual premium amount will be \$1,161.12 from \$1,123.07 
 
-- The EI Employer Premium Rate amount is 2.282%. The employer EI premium is set using the Employer EI Factor field in the Payroll Employer Number Setup – Canada window (Tools \>\> Setup \>\> Payroll-Canada \>\> Employer). This factor must be set to 1.4 to meet the official EI Employer Premium.
+- The EI Employer Premium Rate amount is 2.296%. The employer EI premium is set using the Employer EI Factor field in the Payroll Employer Number Setup – Canada window (Tools \>\> Setup \>\> Payroll-Canada \>\> Employer). This factor must be set to 1.4 to meet the official EI Employer Premium.
 
 #### EI for Quebec employees
 
-- The EI maximum annual insurable earnings amount increases to \$68,900, from \$65,700.
+- The EI maximum annual insurable earnings amount increases to \$70,800, from \$68,900.
 
-- The EI (Quebec) Premium Rate is 1.30%.
+- The EI (Quebec) Premium Rate is 1.29%.
 
-- The maximum annual premium amount is \$895.70, from \$860.67.
+- The maximum annual premium amount is \$913.32, from \$895.70.
 
 
 > [!NOTE]
-> To make it easier to determine CPP and EI maximums between running a payroll in a new year (2026 maximums) and printing T4's from prior years (2025 maximum), two constants are created each with the year maximum in place.
+> To make it easier to determine CPP and EI maximums between running a payroll in a new year (2027 maximums) and printing T4's from prior years (2026 maximum), two constants are created each with the year maximum in place.
 >
 > Example:
-> - Constant 1 2025 Maximum
-> - Constant 2 2026 Maximum
+> - Constant 1 2026 Maximum
+> - Constant 2 2027 Maximum
 > 
-> To determine when you run a 2026 payroll what maximum to use, the system looks to the Federal Basic Personal Amount in the Tax Credit Control window (Tools > Setup > Payroll Canada > Control > Tax Credits).
-> The system expects the amount of $16,452 for Federal Basic personal Amount in the control and then it will pull the 2026 maximum.
+> To determine when you run a 2027 payroll what maximum to use, the system looks to the Federal Basic Personal Amount in the Tax Credit Control window (Tools > Setup > Payroll Canada > Control > Tax Credits).
+> The system expects the amount of $16,879 for Federal Basic personal Amount in the control and then it will pull the 2027 maximum.
 
 #### Canadian Payroll Tax Calculations
 
@@ -356,114 +362,106 @@ The explanation of the Cumulative Averaging convention is the best resource.
 
 #### QPIP
 
-- The QPIP Maximum Annual Insurable Earnings amount increases to \$103,000 from \$98,000.
+- The QPIP Maximum Annual Insurable Earnings amount increases to \$103,000 from \$103,000.
 
 - The Premium Rate amount is 0.430%.
 
-- The Max Premium is \$442.90 from \$484.12.
+- The Max Premium is \$442.90 from \$442.90.
 
-- The Employer Premium Rate is 0.602%. The maximum employer amount is \$620.06 from \$678.16.
+- The Employer Premium Rate is 0.602%. The maximum employer amount is \$620.06 from \$620.06.
 
 ### Federal tax rates and income thresholds
 
-Effective January 1, 2026 the federal tax rate noted below. The federal index factor is 1.020. The income thresholds are revised as follows.
+Effective January 1, 2027 the federal tax rate noted below. The federal index factor is 1.026. The income thresholds are revised as follows.
 
-![income thresholds](media/FED2026.JPG)
+![Income thresholds](media/Federal.png)
 
 ### Federal personal amounts
 
 Federal personal amounts have been increased by fixed amounts as shown in the following table.
 
-The Basic Personal amount is updated to \$16,452 (formerly \$16,129).
+The Basic Personal amount is updated to \$16,879 (formerly \$16,452).
 
-The Spouse Common Law Partner amount increases by the index factor to \$16,452  (formerly \$16,129), if the original amount was not zero.
+The Spouse Common Law Partner amount increases by the index factor to \$16,879  (formerly \$16,452), if the original amount was not zero.
 
-The Eligible Dependent amount increases by the index factor to \$16,452 (formerly \$16,129), if the original amount was not zero.
+The Eligible Dependent amount increases by the index factor to \$16,879 (formerly \$16,452), if the original amount was not zero.
 
 ### Provincial and territorial tax changes
 
-The following provinces and territories have tax changes for 2026.
+The following provinces and territories have tax changes for 2027.
 
 > [!NOTE]
-> The figures in the following tables are those supplied by the relevant revenue agencies. The actual figures calculated by Canadian Payroll may differ slightly due to rounding. This issue is recognized by the CRA and the  differences will not subject you to penalties for over- or under-withholding.
+> For provincial and territorial tax rates, income thresholds, and constants, see the table at the end of this section.
+>
+> The figures in the tables are supplied by the relevant revenue agencies. Canadian Payroll calculations may differ slightly due to rounding. The CRA recognizes these rounding differences and doesn't impose penalties for over- or under-withholding caused by them.
 
 #### Alberta 
 
-- The Alberta basic personal amount is \$22,769 (formerly \$22,323).  
+- The Alberta basic personal amount is \$23,225 (formerly \$22,769).  
 
-- The Alberta spouse or common-law partner amount is \$22,769 (formerly \$22,323).
+- The Alberta spouse or common-law partner amount is \$23,225 (formerly \$22,769).
 
-![Alberta tax changes](media/AB2026.JPG)
 
 #### British Columbia
 
-- The British Columbia basic personal amount increases by the index factor to  \$13,216 (formerly \$12,932).
+- The British Columbia basic personal amount increases by the index factor to  \$13,216 (formerly \$13,216).
 
-- The British Columbia spouse or common-law partner amount (and eligible dependent) increases by the index factor and is revised to \$13,216  (formerly \$12,932).
+- The British Columbia spouse or common-law partner amount (and eligible dependent) increases by the index factor and is revised to \$13,216  (formerly \$13,216).
 
-![British Columbia tax changes](media/BC2026.JPG)
 
 #### Manitoba
 
-- The Manitoba Basic Personal amount is  \$15,780 (formerly \$15,969).
+- The Manitoba Basic Personal amount is  \$15,780 (formerly \$15,780).
 
-- The Manitoba spouse or common-law partner amount is \$15,780 (formerly \$15,969).
+- The Manitoba spouse or common-law partner amount is \$15,780 (formerly \$15,780).
 
-![Manitoba tax changes](media/MB2026.JPG)
 
 #### New Brunswick
 
-- The New Brunswick Basic Personal amount increases by the index factor and is revised to \$13,664 (formerly \$13,396).
+- The New Brunswick Basic Personal amount increases by the index factor and is revised to \$14,019 (formerly \$13,664).
 
-- The spouse or common-law partner amount increases by the index factor and is revised to \$13,664 (formerly \$13,396).
+- The spouse or common-law partner amount increases by the index factor and is revised to \$14,019 (formerly \$13,664).
 
-![New Brunswick tax changes](media/NB2026.JPG)
 
 #### Newfoundland and Labrador
 
-- The Newfoundland and Labrador Basic Personal amount increases by the index factor and is updated to \$11,188 (formerly \$11,067).
+- The Newfoundland and Labrador Basic Personal amount increases by the index factor and is updated to \$15,495 (formerly \$11,188).
 
-- The spouse or common-law partner amount increases by the index factor and is revised to \$11,188 (formerly \$11,067), if the original amount wasn't zero.
+- The spouse or common-law partner amount increases by the index factor and is revised to \$15,495 (formerly \$11,188), if the original amount wasn't zero.
 
-![Newfoundland and Labrador tax changes](media/NL2026.JPG)
 
 #### Northwest Territories
 
-- The Northwest Territories basic personal amount increases by the index factor, and is revised to \$18,198 (formerly \$17,842).
+- The Northwest Territories basic personal amount increases by the index factor, and is revised to \$18,672 (formerly \$18,198).
 
-- The spouse or common-law partner amount increases by the index factor and is revised to \$18,198 (formerly \$17,842), if the original amount wasn't zero.
+- The spouse or common-law partner amount increases by the index factor and is revised to \$18,672 (formerly \$18,198), if the original amount wasn't zero.
 
-![Northwest tax changes](media/NT2026.JPG)
 
 #### Nova Scotia
 
-- The Nova Scotia basic personal BPANS Formula \$11,932 (formerly \$11,744).
+- The Nova Scotia basic personal BPANS Formula \$12,350 (formerly \$11,932).
 
-- The spouse or common-law partner amount is also BPANS Formula \$11,932.
+- The spouse or common-law partner amount is also BPANS Formula \$12,350.
 
-![Nova Scotia tax changes](media/NS2026.JPG)
 
 #### Nunavut
 
-- The Nunavut basic personal amount increases by the index factor and is usually revised to \$19,659 (formerly \$19,274).
+- The Nunavut basic personal amount increases by the index factor and is usually revised to \$20,170 (formerly \$19,659).
 
-- The spouse or common-law partner amount increases by the index factor and is usually revised to \$19,659 (formerly \$19,274, if the original amount was not zero.
+- The spouse or common-law partner amount increases by the index factor and is usually revised to \$20,170 (formerly \$19,659, if the original amount was not zero.
 
-![Nunavut tax changes](media/NU2026.JPG)
 
 #### Ontario
 
-- The Ontario Basic Personal amount increases by the index factor and is usually revised to \$12,989 (formerly \$12,747).
+- The Ontario Basic Personal amount increases by the index factor and is usually revised to \$13,261 (formerly \$12,989).
 
-- The Ontario Spouse or Common-law Partner amount increases by the index factor and is usually revised to \$12,989 (formerly \$12,747).
+- The Ontario Spouse or Common-law Partner amount increases by the index factor and is usually revised to \$13,261 (formerly \$12,989).
 
-![Ontario tax changes](media/ON2026.JPG)
 
 #### Prince Edward Island 
 
-- The legislated Prince Edward Island basic personal amount increased from \$15,000 to \$14,250 
+- The legislated Prince Edward Island basic personal amount increased from \$15,000 to \$15,000 
 
-![Prince Edward island tax changes](media/PE2026.JPG)
 
 #### Quebec
 
@@ -475,19 +473,20 @@ The deduction for Employment income has been increased to \$1,450 formerly \$1,4
 
 #### Saskatchewan 
 
-- The Saskatchewan Basic Personal amount increases by the index factor, so it is usually revised to \$20,381 (formerly \$18,991).
+- The Saskatchewan Basic Personal amount increases by the index factor, so it is usually revised to \$21,411 (formerly \$20,381).
 
-- The Spouse Common Law Partner amount increases by the index factor, so it is  usually revised to \$20,381 (formerly \$18,991.
+- The Spouse Common Law Partner amount increases by the index factor, so it is  usually revised to \$21,411 (formerly \$20,381).
 
-![Saskatchewan tax changes](media/SK2026.JPG)
 
 #### Yukon
 
-- The Yukon basic personal amount increases by the index factor and is usually revised to BPAYT formula \$16,452 (formerly \$16,129).
+- The Yukon basic personal amount increases by the index factor and is usually revised to BPAYT formula \$16,879 (formerly \$16,452).
 
-- The spouse or common-law partner amount increases by the index factor and is usually revised to BPAYT formula \$16,452 (formerly \$16,129), provided the original amount was not zero.
+- The spouse or common-law partner amount increases by the index factor and is usually revised to BPAYT formula \$16,879 (formerly \$16,452), provided the original amount was not zero.
 
-![Yukon tax changes](media/YT2026.JPG)
+####  Table:  Rates (R,V), income thresholds (A), and constants (K, KP) for 2027
+
+![Table rates](media/Table%20rates.png)
 
 ### Updating basic personal amounts
 
@@ -499,33 +498,33 @@ To update the Basic Personal amounts go to: Tools\>\> Routines\>\> PayrollCanada
 
 The personal tax credit amounts specified in the P_CPY_Control table will be updated to:
 
-- The federal Basic Personal amount = \$16,452
+- The federal Basic Personal amount = \$16,879
 
 - Quebec TP-105.3-V Base amount = \$18,952
 
-- Alberta basic personal amount = \$22,769
+- Alberta basic personal amount = \$23,225
 
 - British Columbia basic personal amount = \$13,216
 
 - Manitoba Basic Personal amount =  \$15,780
 
-- New Brunswick Basic Personal amount = \$13,664
+- New Brunswick Basic Personal amount = \$14,019
 
-- Newfoundland and Labrador Basic Personal amount = \$11,188
+- Newfoundland and Labrador Basic Personal amount = \$15,495
 
-- Northwest Territories basic personal amount = \$18,198
+- Northwest Territories basic personal amount = \$18,672
 
-- Nova Scotia basic personal amount BPANS formula  \$11,932
+- Nova Scotia basic personal amount BPANS formula  \$12,350
 
-- Nunavut basic personal amount = \$19,659
+- Nunavut basic personal amount = \$20,170
 
-- Ontario Basic Personal amount = \$12,989
+- Ontario Basic Personal amount = \$13,261
 
 - Prince Edward Island basic personal amount = \$15,000
 
-- Saskatchewan Basic Personal amount = \$20,381
+- Saskatchewan Basic Personal amount = \$21,411
 
-- Yukon basic personal amount = \$16,452 BPAYT formula
+- Yukon basic personal amount = \$16,879 BPAYT formula
 
 You can view these amounts in the Tax Credits window by going to: Tools \>\> Setup \>\> Payroll-Canada \>\> Control \>\> Tax Credits
 
@@ -533,18 +532,18 @@ You can view these amounts in the Tax Credits window by going to: Tools \>\> Set
 
 The following table shows how Index Factors as specified in the Tax Credit Indexation Factors window (Payroll Reset Files window (Tools\>\>Routines\>\>PayrollCanada\>\>Year End File Reset\>\>Tax Credit Indexation Factors) have been updated.
 
-| **Taxing authority**      | **2026 index factor** | **2025 index factor** |
+| **Taxing authority**      | **2027 index factor** | **2026 index factor** |
 |---------------------------|-----------------------|-----------------------|
-| Federal                   | 1.020                 | 1.027                 |
+| Federal                   | 1.026                 | 1.020                 |
 | Alberta                   | 1.020                 | 1.020                 |
-| British Columbia          | 1.022                 | 1.028                 |
-| Manitoba                  | 1.021                 | 1.012                 |
-| New Brunswick             | 1.020                 | 1.027                 |
-| Newfoundland and Labrador | 1.011                 | 1.023                 |
-| Northwest Territories     | 1.020                 | 1.027                 |
-| Nova Scotia               | 1.016                 | 1.031                 |
-| Nunavut                   | 1.020                 | 1.027                 |
-| Ontario                   | 1.019                 | 1.028                 |
+| British Columbia          | 1.000                 | 1.022                 |
+| Manitoba                  | 1.000                 | 1.021                 |
+| New Brunswick             | 1.026                 | 1.020                 |
+| Newfoundland and Labrador | 1.033                 | 1.011                 |
+| Northwest Territories     | 1.026                 | 1.020                 |
+| Nova Scotia               | 1.035                 | 1.016                 |
+| Nunavut                   | 1.026                 | 1.020                 |
+| Ontario                   | 1.021                 | 1.019                 |
 | Prince Edward Island      | 1.000                 | 1.000                 |
-| Saskatchewan              | 1.020                 | 1.027                 |
-| Yukon                     | 1.020                 | 1.027                 |
+| Saskatchewan              | 1.026                 | 1.020                 |
+| Yukon                     | 1.026                 | 1.020                 |
