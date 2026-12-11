@@ -303,6 +303,12 @@ Contribution rates for both employers and employees for 2027 is 5.75%. The follo
 > - As part of this, we need to track the additional tax withholding and display it in the same places as the original CPP/QPP.
 > - **No new codes need to be set up for this**
 
+#### CPP2
+
+CPP2 is the additional CPP contribution calculated on earnings above the YMPE, up to the Year’s Additional Maximum Pensionable Earnings (YAMPE).
+For 2027:
+- CPP2: 4.0% rate, with a YAMPE of $87,400, covering the $10,700 of additional pensionable earnings and a maximum annual contribution of $428.0011
+
 
 #### EI for non-Quebec employees
 
@@ -366,7 +372,7 @@ The explanation of the Cumulative Averaging convention is the best resource.
 
 ### Federal tax rates and income thresholds
 
-Effective January 1, 2027 the federal tax rate noted below. The federal index factor is 1.020. The income thresholds are revised as follows.
+Effective January 1, 2027 the federal tax rate noted below. The federal index factor is 1.026. The income thresholds are revised as follows.
 
 ![Income thresholds](media/Federal.png)
 
