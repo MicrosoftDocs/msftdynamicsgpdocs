@@ -368,7 +368,7 @@ The explanation of the Cumulative Averaging convention is the best resource.
 
 Effective January 1, 2027 the federal tax rate noted below. The federal index factor is 1.020. The income thresholds are revised as follows.
 
-![Income thresholds](Table rates.png)
+![Income thresholds](media/Federal.png)
 
 ### Federal personal amounts
 
@@ -480,7 +480,7 @@ The deduction for Employment income has been increased to \$1,450 formerly \$1,4
 
 ####  Table:  Rates (R,V), income thresholds (A), and constants (K, KP) for 2027
 
-![Table rates](/media/Table rates.png)
+![Table rates](media/Table%20rates.png)
 
 ### Updating basic personal amounts
 
